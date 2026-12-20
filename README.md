@@ -1,49 +1,56 @@
 # Hi, I’m Tapash Ranjan Mishra 👋
 
-**Final-year BCA student in India · Python developer · Browser game creator**
+**AI/ML & Full-Stack Developer · Final-year BCA student · Former Systems Intern at MCL**
 
-I build browser games and experiment with language models. My recent projects range from a neon racing game to a classifier that checks for prompt injection in English, Hindi and Hinglish.
-
-**[View my portfolio](https://myportfolio-pi-red-51.vercel.app/)** · [Featured projects](#featured-projects) · [All repositories](https://github.com/tapashranjanmishra?tab=repositories) · [Work with me](#open-to-work--freelancing)
+[**Portfolio**](https://myportfolio-pi-red-51.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/tapashranjanmishra/) · [Email](mailto:mishratapash2103@gmail.com) · [Repositories](https://github.com/tapashranjanmishra?tab=repositories)
 
 ## About me
 
-I like working on the details that change how people use software. In a racing game, that means making steering feel natural on a phone. In a document assistant, it means finding the right passage before generating an answer.
+I study Artificial Intelligence and Machine Learning at Assam down town University, where I’m part of the 2024–2027 BCA cohort. I build tools that help people search and understand documents, especially when those documents need to stay on their own devices.
 
-## Featured projects
+## Featured project · Offline AI PDF Assistant
 
-| Project | What I worked on |
-| --- | --- |
-| **Multilingual Prompt Injection Detection** | Trained a text classifier on benign and malicious prompts, including Hindi written in Latin script. Used TF-IDF and logistic regression, then checked errors with a confusion matrix. |
-| **Neon Drift - Midnight Rush** | Built a browser racing game with touch controls for mobile players. |
-| **Document Q&A Assistant** | Combined document retrieval with a local language model through Ollama to answer questions using relevant passages. |
-| **Supermarket Simulator** | Built a store management game and worked on the transition from the main menu into gameplay. |
-| **FitLife** | Mapped the steps from choosing an exercise to saving a workout and reviewing progress. Designed separate flows for fitness goals and water intake. |
+During my **Systems Department internship at Mahanadi Coalfields Limited** in Sambalpur (July–August 2026), I built a Streamlit app that answers questions about PDFs offline.
 
-## Technical skills
+Here’s how the app handles a question like *“Which section lists the application deadlines?”*
 
-- **Machine learning** - Prepare labelled text, train classifiers and evaluate precision, recall and F1 scores.
-- **Game development** - Build browser interactions and adapt controls for touchscreens.
-- **UI/UX design** - Turn user journeys into navigation maps and screen-by-screen flows.
+1. **Index the PDF.** The app splits the text into passages, creates embeddings with Hugging Face and stores them in a FAISS index.
+2. **Find relevant passages.** It searches by meaning, so the question can match wording like *“last date to apply.”*
+3. **Generate an answer locally.** Llama 3.2 runs through Ollama and uses the retrieved passages to answer the question.
 
-## Technology stack
+This approach is called retrieval-augmented generation (RAG). Both search and answer generation run on the user’s machine.
 
-| Area | Tools |
-| --- | --- |
-| Web | JavaScript · HTML · CSS |
-| Machine learning and local AI | Python · scikit-learn · Ollama |
-| Design and development | Figma · GitHub |
+## More projects
+
+| Project | What I built | Technologies |
+| --- | --- | --- |
+| Multilingual prompt injection detection | A research prototype that classifies prompts in English, Hindi and Hinglish to flag potential attacks on RAG systems. | Python, scikit-learn, TF-IDF, logistic regression |
+| Legal document simplifier | A prototype that summarises complex legal text, highlights key terms and supports multiple languages. | Python, NLP, Streamlit |
+| Online learning platform | A full-stack application with interactive React components and a Node.js backend. | MongoDB, Express, React, Node.js |
+| Mood tracker | A web app for logging daily moods and visualising patterns over time. | HTML, CSS, JavaScript |
+
+## Technical skills & tools
+
+- **Programming** — Python, JavaScript, SQL, Java, C and C++
+- **AI and data** — LangChain, Hugging Face, FAISS, Ollama, pandas, NumPy and OpenCV
+- **Web development** — React, Node.js, Express, Streamlit, HTML and CSS
+- **Databases and developer tools** — MySQL, MongoDB, Git, GitHub, Postman and VS Code
 
 ## Currently learning
 
-- How to test multilingual classifiers on unfamiliar phrasing and spelling variations.
-- How to check whether retrieved passages support a model’s answer.
-- How to keep browser games responsive across screen sizes.
+I’m exploring how to evaluate multilingual AI systems. One question I’m working on is whether a prompt classifier makes the same decision when someone switches between Hindi and English or writes Hindi in Latin script.
+
+## Campus & community
+
+I’m a core member of the Da-Vinci Coder Club at Assam down town University. I’ve been selected twice for the university’s internal Smart India Hackathon and participated in the Open Innovation Hackathon 2025.
+
+## GitHub statistics
+
+[![GitHub followers](https://img.shields.io/github/followers/tapashranjanmishra?label=Followers&style=flat&color=2563eb)](https://github.com/tapashranjanmishra?tab=followers)
+[![GitHub stars](https://img.shields.io/github/stars/tapashranjanmishra?label=Total%20stars&style=flat&color=7c3aed)](https://github.com/tapashranjanmishra?tab=repositories&sort=stargazers)
 
 ## Open to work & freelancing
 
-I’m looking for junior developer roles and freelance projects. I’m especially interested in Python prototypes, browser games and interactive web interfaces.
+I’m available for internships, junior developer roles and freelance projects in AI/ML and full-stack development. If you’re building a document search tool, an AI prototype or a web app, I’d love to hear what you have in mind.
 
-## Contact
-
-Visit [my portfolio](https://myportfolio-pi-red-51.vercel.app/) or find me on GitHub at [@tapashranjanmishra](https://github.com/tapashranjanmishra). For public project questions or feedback, open an issue in the relevant repository.
+[**Email me**](mailto:mishratapash2103@gmail.com) · [Connect on LinkedIn](https://www.linkedin.com/in/tapashranjanmishra/) · [Visit my portfolio](https://myportfolio-pi-red-51.vercel.app/)
