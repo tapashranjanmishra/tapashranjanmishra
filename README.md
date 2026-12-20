@@ -15,16 +15,16 @@ I like working on the details that change how people use software. In a racing g
 | Project | What I worked on |
 | --- | --- |
 | **Multilingual Prompt Injection Detection** | Trained a text classifier on benign and malicious prompts, including Hindi written in Latin script. Used TF-IDF and logistic regression, then checked errors with a confusion matrix. |
-| **Neon Drift — Midnight Rush** | Built a browser racing game with touch controls for mobile players. |
+| **Neon Drift - Midnight Rush** | Built a browser racing game with touch controls for mobile players. |
 | **Document Q&A Assistant** | Combined document retrieval with a local language model through Ollama to answer questions using relevant passages. |
 | **Supermarket Simulator** | Built a store management game and worked on the transition from the main menu into gameplay. |
 | **FitLife** | Mapped the steps from choosing an exercise to saving a workout and reviewing progress. Designed separate flows for fitness goals and water intake. |
 
 ## Technical skills
 
-- **Machine learning** — Prepare labelled text, train classifiers and evaluate precision, recall and F1 scores.
-- **Game development** — Build browser interactions and adapt controls for touchscreens.
-- **UI/UX design** — Turn user journeys into navigation maps and screen-by-screen flows.
+- **Machine learning** - Prepare labelled text, train classifiers and evaluate precision, recall and F1 scores.
+- **Game development** - Build browser interactions and adapt controls for touchscreens.
+- **UI/UX design** - Turn user journeys into navigation maps and screen-by-screen flows.
 
 ## Technology stack
 
@@ -40,14 +40,9 @@ I like working on the details that change how people use software. In a racing g
 - How to check whether retrieved passages support a model’s answer.
 - How to keep browser games responsive across screen sizes.
 
-## GitHub statistics
-
-[![GitHub followers](https://img.shields.io/github/followers/tapashranjanmishra?label=Followers&style=flat&color=2563eb)](https://github.com/tapashranjanmishra?tab=followers)
-[![GitHub stars](https://img.shields.io/github/stars/tapashranjanmishra?label=Total%20stars&style=flat&color=7c3aed)](https://github.com/tapashranjanmishra?tab=repositories&sort=stargazers)
-
 ## Open to work & freelancing
 
-I’m looking for internships, junior developer roles and freelance projects. I’m especially interested in Python prototypes, browser games and interactive web interfaces.
+I’m looking for junior developer roles and freelance projects. I’m especially interested in Python prototypes, browser games and interactive web interfaces.
 
 ## Contact
 
