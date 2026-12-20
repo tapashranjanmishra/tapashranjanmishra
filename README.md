@@ -31,10 +31,10 @@ This approach is called retrieval-augmented generation (RAG). Both search and an
 
 ## Technical skills & tools
 
-- **Programming** — Python, JavaScript, SQL, Java, C and C++
-- **AI and data** — LangChain, Hugging Face, FAISS, Ollama, pandas, NumPy and OpenCV
-- **Web development** — React, Node.js, Express, Streamlit, HTML and CSS
-- **Databases and developer tools** — MySQL, MongoDB, Git, GitHub, Postman and VS Code
+- **Programming** - Python, JavaScript, SQL, Java, C and C++
+- **AI and data** - LangChain, Hugging Face, FAISS, Ollama, pandas, NumPy and OpenCV
+- **Web development** - React, Node.js, Express, Streamlit, HTML and CSS
+- **Databases and developer tools** - MySQL, MongoDB, Git, GitHub, Postman and VS Code
 
 ## Currently learning
 
@@ -43,11 +43,6 @@ I’m exploring how to evaluate multilingual AI systems. One question I’m work
 ## Campus & community
 
 I’m a core member of the Da-Vinci Coder Club at Assam down town University. I’ve been selected twice for the university’s internal Smart India Hackathon and participated in the Open Innovation Hackathon 2025.
-
-## GitHub statistics
-
-[![GitHub followers](https://img.shields.io/github/followers/tapashranjanmishra?label=Followers&style=flat&color=2563eb)](https://github.com/tapashranjanmishra?tab=followers)
-[![GitHub stars](https://img.shields.io/github/stars/tapashranjanmishra?label=Total%20stars&style=flat&color=7c3aed)](https://github.com/tapashranjanmishra?tab=repositories&sort=stargazers)
 
 ## Open to work & freelancing
 
