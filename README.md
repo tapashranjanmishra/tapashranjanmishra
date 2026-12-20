@@ -46,6 +46,6 @@ I’m a core member of the Da-Vinci Coder Club at Assam down town University. I�
 
 ## Open to work & freelancing
 
-I’m available for internships, junior developer roles and freelance projects in AI/ML and full-stack development. If you’re building a document search tool, an AI prototype or a web app, I’d love to hear what you have in mind.
+I’m available for junior developer roles and freelance projects in AI/ML and full-stack development. If you’re building a document search tool, an AI prototype or a web app, I’d love to hear what you have in mind.
 
 [**Email me**](mailto:mishratapash2103@gmail.com) · [Connect on LinkedIn](https://www.linkedin.com/in/tapashranjanmishra/) · [Visit my portfolio](https://myportfolio-pi-red-51.vercel.app/)
